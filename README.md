@@ -8,5 +8,5 @@
 6- git log //para ver todos los commit
 7- git commit --amend //para arreglar el nombre del commit. Seleccionar i y puefo borrar el nombre, para salir esc + : wq!
 8- git checkout -b rama-heroes 
-9-kakakak ee
+
 
