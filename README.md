@@ -11,4 +11,5 @@
 9. git checkout master
 10. git merge rama-heroes //para recuperar un archivo que se haya borrado seleccionar esc + : wq!
 11. git branch -d rama-heroes /para borrar una rama
-12. git push
+12. git push //para subirlo a git
+13. git commit -am //para hacerlo mas rapido y no usar git add .  y luego el git commit, con este ya se guarda todo 
