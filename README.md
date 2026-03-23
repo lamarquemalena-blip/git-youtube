@@ -1,0 +1,11 @@
+# Comandos útiles 
+
+1- git init
+2- git add .
+3- git reset . 
+4- git commit -m
+5- git checkout -- .
+6- git log //para ver todos los commit
+7- git commit --amend //para arreglar el nombre del commit. Seleccionar i y puefo borrar el nombre, para salir esc + : wq!
+8- git checkout -b rama-heroes
+
